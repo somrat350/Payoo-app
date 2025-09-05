@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="./css/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    
+    <div class="bg-[#F4F5F7] w-full max-w-[450px] h-full mx-auto flex flex-col">
+      <div class="flex flex-col gap-3">
+        <nav
+          class="flex items-center justify-between p-5 h-20 border border-b-gray-300"
+        >
+          <div class="flex gap-3 items-center w-fit">
+            <img src="assets/Group.png" alt="" class="w-14" />
+            <div class="flex flex-col gap-1">
+              <span class="text-2xl text-black font-bold">$<span id="money"></span></span>
+              <span class="text-base text-[#08080850]">Available Balance</span>
+            </div>
+          </div>
+          <button
+            class="text-[#08080875] font-medium px-3 py-2 rounded-lg border border-gray-300"
+          >
+            <i class="fa-solid fa-arrow-right-from-bracket mr-2 rotate-180"></i>Log Out
+          </button>
+        </nav>
+
+        <div class="flex flex-col gap-3 p-5">
+          <h3 class="text-2xl text-black font-bold">🔥 Welcome to Payoo!</h3>
+          <p class="text-base text-[#08080875] font-medium">
+            Enjoy easy and convenient financial services with us. Cashout charge
+            is low and
+          </p>
+        </div>
+
+        <div class="grid grid-cols-3 p-5 gap-4 bg-white action_container">
+
+          <div
+            class="flex flex-col justify-center items-center gap-2 border border-gray-300 rounded-xl p-5 cursor-pointer cards"
+          >
+            <img src="assets/wallet1.png" alt="" class="w-6 h-6" />
+            <span class="text-[#08080890] text-sm font-medium">Add Money</span>
+          </div>
+
+          <div
+            class="flex flex-col justify-center items-center gap-2 border border-gray-300 rounded-xl p-5 cursor-pointer cards"
+          >
+            <img src="assets/send1.png" alt="" class="w-6 h-6" />
+            <span class="text-[#08080890] text-sm font-medium">Cashout</span>
+          </div>
+
+          <div
+            class="flex flex-col justify-center items-center gap-2 border border-gray-300 rounded-xl p-5 cursor-pointer cards"
+          >
+            <img src="assets/money1.png" alt="" class="w-6 h-6" />
+            <span class="text-[#08080890] text-sm font-medium">Transfer</span>
+          </div>
+
+          <div
+            class="flex flex-col justify-center items-center gap-2 border border-gray-300 rounded-xl p-5 cursor-pointer cards"
+          >
+            <img src="assets/bonus1.png" alt="" class="w-6 h-6" />
+            <span class="text-[#08080890] text-sm font-medium">Get Bonus</span>
+          </div>
+
+          <div
+            class="flex flex-col justify-center items-center gap-2 border border-gray-300 rounded-xl p-5 cursor-pointer cards"
+          >
+            <img src="assets/purse1.png" alt="" class="w-6 h-6" />
+            <span class="text-[#08080890] text-sm font-medium">Pay Bill</span>
+          </div>
+
+          <div
+            class="flex flex-col justify-center items-center gap-2 border border-gray-300 rounded-xl p-5 cursor-pointer cards"
+          >
+            <img src="assets/transaction1.png" alt="" class="w-6 h-6" />
+            <span class="text-[#08080890] text-sm font-medium">Transactions</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="card_content" class="flex flex-col gap-3 p-5"></div>
+
+    </div>
+
+
+
+
+    <script src="js/dashboard.js"></script>
+
+  </body>
+</html>

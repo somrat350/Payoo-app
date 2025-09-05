@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.active-card{
+  border: 1px solid #0874F2;
+  background-color: #0875f22b;
+}
+
+.active-card span{
+  color: #0874F2;
+}
